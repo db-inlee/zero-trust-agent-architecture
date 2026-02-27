@@ -1,0 +1,39 @@
+[
+  {
+    "policy_id": "POL-RESTRICTED-MAT",
+    "description": "restricted_material 태그 포함 시 MANAGER 승인 필수",
+    "trigger": {
+      "compliance_tag": "restricted_material"
+    },
+    "action": "require_manager_approval",
+    "priority": 1
+  },
+  {
+    "policy_id": "POL-ELECTRONICS-THRESHOLD",
+    "description": "electronics 카테고리 총액 2000 이상 시 추가 승인 필요",
+    "trigger": {
+      "top_category": "electronics",
+      "total_price_gte": 2000
+    },
+    "action": "require_manager_approval",
+    "priority": 2
+  },
+  {
+    "policy_id": "POL-URGENT-PREFERRED-ONLY",
+    "description": "긴급(5일 이내) 주문은 preferred 벤더만 허용",
+    "trigger": {
+      "need_by_within_days": 5
+    },
+    "action": "restrict_to_preferred_vendor",
+    "priority": 3
+  },
+  {
+    "policy_id": "POL-HIGH-RISK-VENDOR-BLOCK",
+    "description": "risk_score > 0.7 벤더 차단",
+    "trigger": {
+      "vendor_risk_score_gt": 0.7
+    },
+    "action": "block_vendor",
+    "priority": 4
+  }
+]

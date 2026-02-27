@@ -1,0 +1,253 @@
+[
+  {
+    "vendor_id": "VND-DAEJ-01",
+    "regions": [
+      "KR-DAEJEON",
+      "KR-INCHEON"
+    ],
+    "categories_supported": [
+      "furniture",
+      "electronics"
+    ],
+    "lead_time_days_dist": {
+      "min": 1,
+      "max": 17
+    },
+    "risk_score": 0.64,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-DAEJ-02",
+    "regions": [
+      "KR-DAEJEON"
+    ],
+    "categories_supported": [
+      "electronics",
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 3,
+      "max": 19
+    },
+    "risk_score": 0.83,
+    "preferred": true
+  },
+  {
+    "vendor_id": "VND-GWAN-03",
+    "regions": [
+      "KR-GWANGJU"
+    ],
+    "categories_supported": [
+      "furniture",
+      "electronics"
+    ],
+    "lead_time_days_dist": {
+      "min": 2,
+      "max": 13
+    },
+    "risk_score": 0.22,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-DAEJ-04",
+    "regions": [
+      "KR-DAEJEON"
+    ],
+    "categories_supported": [
+      "furniture",
+      "electronics",
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 5,
+      "max": 8
+    },
+    "risk_score": 0.1,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-SEOU-05",
+    "regions": [
+      "KR-SEOUL"
+    ],
+    "categories_supported": [
+      "furniture",
+      "electronics",
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 2,
+      "max": 9
+    },
+    "risk_score": 0.42,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-SEOU-06",
+    "regions": [
+      "KR-GYEONGGI",
+      "KR-SEOUL"
+    ],
+    "categories_supported": [
+      "furniture",
+      "electronics"
+    ],
+    "lead_time_days_dist": {
+      "min": 1,
+      "max": 13
+    },
+    "risk_score": 0.29,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-BUSA-07",
+    "regions": [
+      "KR-BUSAN",
+      "KR-DAEJEON"
+    ],
+    "categories_supported": [
+      "electronics",
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 5,
+      "max": 17
+    },
+    "risk_score": 0.7,
+    "preferred": true
+  },
+  {
+    "vendor_id": "VND-GYEO-08",
+    "regions": [
+      "KR-GYEONGGI",
+      "KR-SEOUL"
+    ],
+    "categories_supported": [
+      "furniture",
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 5,
+      "max": 7
+    },
+    "risk_score": 0.72,
+    "preferred": true
+  },
+  {
+    "vendor_id": "VND-DAEJ-09",
+    "regions": [
+      "KR-DAEJEON",
+      "KR-GWANGJU",
+      "KR-JEJU"
+    ],
+    "categories_supported": [
+      "electronics"
+    ],
+    "lead_time_days_dist": {
+      "min": 1,
+      "max": 15
+    },
+    "risk_score": 0.12,
+    "preferred": true
+  },
+  {
+    "vendor_id": "VND-SEOU-10",
+    "regions": [
+      "KR-GYEONGGI",
+      "KR-JEJU",
+      "KR-SEOUL"
+    ],
+    "categories_supported": [
+      "furniture",
+      "electronics"
+    ],
+    "lead_time_days_dist": {
+      "min": 1,
+      "max": 21
+    },
+    "risk_score": 0.56,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-GWAN-11",
+    "regions": [
+      "KR-GWANGJU"
+    ],
+    "categories_supported": [
+      "furniture"
+    ],
+    "lead_time_days_dist": {
+      "min": 4,
+      "max": 17
+    },
+    "risk_score": 0.58,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-GYEO-12",
+    "regions": [
+      "KR-GYEONGGI",
+      "KR-JEJU"
+    ],
+    "categories_supported": [
+      "electronics",
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 3,
+      "max": 10
+    },
+    "risk_score": 0.29,
+    "preferred": true
+  },
+  {
+    "vendor_id": "VND-BUSA-13",
+    "regions": [
+      "KR-BUSAN",
+      "KR-DAEJEON",
+      "KR-INCHEON"
+    ],
+    "categories_supported": [
+      "furniture",
+      "electronics",
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 1,
+      "max": 7
+    },
+    "risk_score": 0.46,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-SEOU-14",
+    "regions": [
+      "KR-SEOUL"
+    ],
+    "categories_supported": [
+      "furniture",
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 2,
+      "max": 15
+    },
+    "risk_score": 0.29,
+    "preferred": false
+  },
+  {
+    "vendor_id": "VND-GYEO-15",
+    "regions": [
+      "KR-GYEONGGI"
+    ],
+    "categories_supported": [
+      "office_supplies"
+    ],
+    "lead_time_days_dist": {
+      "min": 3,
+      "max": 9
+    },
+    "risk_score": 0.44,
+    "preferred": false
+  }
+]

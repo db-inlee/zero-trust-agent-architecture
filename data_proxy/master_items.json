@@ -1,0 +1,760 @@
+[
+  {
+    "sku": "OFFIC-ERG-001",
+    "item_name": "office_chair",
+    "category_path": [
+      "furniture",
+      "chair",
+      "office_chair"
+    ],
+    "tier": "ergonomic",
+    "material": "PU_leather",
+    "base_unit_price": 651,
+    "compliance_tags": [
+      "restricted_material"
+    ],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "OFFIC-ERG-002",
+    "item_name": "office_chair",
+    "category_path": [
+      "furniture",
+      "chair",
+      "office_chair"
+    ],
+    "tier": "ergonomic",
+    "material": "fabric",
+    "base_unit_price": 359,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "CONFE-BUD-003",
+    "item_name": "conference_chair",
+    "category_path": [
+      "furniture",
+      "chair",
+      "conference_chair"
+    ],
+    "tier": "budget",
+    "material": "fabric",
+    "base_unit_price": 95,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "CONFE-STA-004",
+    "item_name": "conference_chair",
+    "category_path": [
+      "furniture",
+      "chair",
+      "conference_chair"
+    ],
+    "tier": "standard",
+    "material": "fabric",
+    "base_unit_price": 367,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "STAND-ERG-005",
+    "item_name": "standing_desk",
+    "category_path": [
+      "furniture",
+      "desk",
+      "standing_desk"
+    ],
+    "tier": "ergonomic",
+    "material": "metal",
+    "base_unit_price": 1506,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "STAND-ERG-006",
+    "item_name": "standing_desk",
+    "category_path": [
+      "furniture",
+      "desk",
+      "standing_desk"
+    ],
+    "tier": "ergonomic",
+    "material": "wood",
+    "base_unit_price": 1729,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "STAND-STA-007",
+    "item_name": "standing_desk",
+    "category_path": [
+      "furniture",
+      "desk",
+      "standing_desk"
+    ],
+    "tier": "standard",
+    "material": "wood",
+    "base_unit_price": 740,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "STAND-STA-008",
+    "item_name": "standing_desk",
+    "category_path": [
+      "furniture",
+      "desk",
+      "standing_desk"
+    ],
+    "tier": "standard",
+    "material": "wood",
+    "base_unit_price": 489,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "STAND-STA-009",
+    "item_name": "standing_desk",
+    "category_path": [
+      "furniture",
+      "desk",
+      "standing_desk"
+    ],
+    "tier": "standard",
+    "material": "metal",
+    "base_unit_price": 1536,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "REGUL-BUD-010",
+    "item_name": "regular_desk",
+    "category_path": [
+      "furniture",
+      "desk",
+      "regular_desk"
+    ],
+    "tier": "budget",
+    "material": "wood",
+    "base_unit_price": 592,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "REGUL-BUD-011",
+    "item_name": "regular_desk",
+    "category_path": [
+      "furniture",
+      "desk",
+      "regular_desk"
+    ],
+    "tier": "budget",
+    "material": "metal",
+    "base_unit_price": 415,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "FILIN-STA-012",
+    "item_name": "filing_cabinet",
+    "category_path": [
+      "furniture",
+      "storage",
+      "filing_cabinet"
+    ],
+    "tier": "standard",
+    "material": "metal",
+    "base_unit_price": 228,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "FILIN-STA-013",
+    "item_name": "filing_cabinet",
+    "category_path": [
+      "furniture",
+      "storage",
+      "filing_cabinet"
+    ],
+    "tier": "standard",
+    "material": "metal",
+    "base_unit_price": 274,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "4K_MO-PRE-014",
+    "item_name": "4k_monitor",
+    "category_path": [
+      "electronics",
+      "monitor",
+      "4k_monitor"
+    ],
+    "tier": "premium",
+    "material": "VA",
+    "base_unit_price": 1077,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "4K_MO-STA-015",
+    "item_name": "4k_monitor",
+    "category_path": [
+      "electronics",
+      "monitor",
+      "4k_monitor"
+    ],
+    "tier": "standard",
+    "material": "IPS",
+    "base_unit_price": 700,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "4K_MO-PRE-016",
+    "item_name": "4k_monitor",
+    "category_path": [
+      "electronics",
+      "monitor",
+      "4k_monitor"
+    ],
+    "tier": "premium",
+    "material": "IPS",
+    "base_unit_price": 1296,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "4K_MO-PRE-017",
+    "item_name": "4k_monitor",
+    "category_path": [
+      "electronics",
+      "monitor",
+      "4k_monitor"
+    ],
+    "tier": "premium",
+    "material": "VA",
+    "base_unit_price": 464,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "ULTRA-STA-018",
+    "item_name": "ultrawide_monitor",
+    "category_path": [
+      "electronics",
+      "monitor",
+      "ultrawide_monitor"
+    ],
+    "tier": "standard",
+    "material": "VA",
+    "base_unit_price": 1048,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "ULTRA-STA-019",
+    "item_name": "ultrawide_monitor",
+    "category_path": [
+      "electronics",
+      "monitor",
+      "ultrawide_monitor"
+    ],
+    "tier": "standard",
+    "material": "IPS",
+    "base_unit_price": 1842,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "ULTRA-PRE-020",
+    "item_name": "ultrabook",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "ultrabook"
+    ],
+    "tier": "premium",
+    "material": "plastic",
+    "base_unit_price": 1371,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "ULTRA-BUD-021",
+    "item_name": "ultrabook",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "ultrabook"
+    ],
+    "tier": "budget",
+    "material": "plastic",
+    "base_unit_price": 3194,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "ULTRA-BUD-022",
+    "item_name": "ultrabook",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "ultrabook"
+    ],
+    "tier": "budget",
+    "material": "plastic",
+    "base_unit_price": 2282,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "ULTRA-PRE-023",
+    "item_name": "ultrabook",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "ultrabook"
+    ],
+    "tier": "premium",
+    "material": "plastic",
+    "base_unit_price": 1172,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "ULTRA-PRE-024",
+    "item_name": "ultrabook",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "ultrabook"
+    ],
+    "tier": "premium",
+    "material": "aluminum",
+    "base_unit_price": 3370,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "WORKS-PRE-025",
+    "item_name": "workstation_laptop",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "workstation"
+    ],
+    "tier": "premium",
+    "material": "magnesium",
+    "base_unit_price": 3063,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "WORKS-STA-026",
+    "item_name": "workstation_laptop",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "workstation"
+    ],
+    "tier": "standard",
+    "material": "magnesium",
+    "base_unit_price": 3766,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "WORKS-PRE-027",
+    "item_name": "workstation_laptop",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "workstation"
+    ],
+    "tier": "premium",
+    "material": "aluminum",
+    "base_unit_price": 4292,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "WORKS-STA-028",
+    "item_name": "workstation_laptop",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "workstation"
+    ],
+    "tier": "standard",
+    "material": "magnesium",
+    "base_unit_price": 1956,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "WORKS-PRE-029",
+    "item_name": "workstation_laptop",
+    "category_path": [
+      "electronics",
+      "laptop",
+      "workstation"
+    ],
+    "tier": "premium",
+    "material": "magnesium",
+    "base_unit_price": 1513,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "KEYBO-BUD-030",
+    "item_name": "keyboard",
+    "category_path": [
+      "electronics",
+      "peripheral",
+      "keyboard"
+    ],
+    "tier": "budget",
+    "material": "mechanical",
+    "base_unit_price": 159,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "KEYBO-BUD-031",
+    "item_name": "keyboard",
+    "category_path": [
+      "electronics",
+      "peripheral",
+      "keyboard"
+    ],
+    "tier": "budget",
+    "material": "membrane",
+    "base_unit_price": 245,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "KEYBO-BUD-032",
+    "item_name": "keyboard",
+    "category_path": [
+      "electronics",
+      "peripheral",
+      "keyboard"
+    ],
+    "tier": "budget",
+    "material": "mechanical",
+    "base_unit_price": 69,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "KEYBO-ERG-033",
+    "item_name": "keyboard",
+    "category_path": [
+      "electronics",
+      "peripheral",
+      "keyboard"
+    ],
+    "tier": "ergonomic",
+    "material": "mechanical",
+    "base_unit_price": 183,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "MOUSE-ERG-034",
+    "item_name": "mouse",
+    "category_path": [
+      "electronics",
+      "peripheral",
+      "mouse"
+    ],
+    "tier": "ergonomic",
+    "material": "wired",
+    "base_unit_price": 98,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "MOUSE-ERG-035",
+    "item_name": "mouse",
+    "category_path": [
+      "electronics",
+      "peripheral",
+      "mouse"
+    ],
+    "tier": "ergonomic",
+    "material": "wireless",
+    "base_unit_price": 41,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "WEBCA-PRE-036",
+    "item_name": "webcam",
+    "category_path": [
+      "electronics",
+      "peripheral",
+      "webcam"
+    ],
+    "tier": "premium",
+    "material": "1080p",
+    "base_unit_price": 161,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "WEBCA-PRE-037",
+    "item_name": "webcam",
+    "category_path": [
+      "electronics",
+      "peripheral",
+      "webcam"
+    ],
+    "tier": "premium",
+    "material": "4k",
+    "base_unit_price": 175,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "PEN-PRE-038",
+    "item_name": "pen",
+    "category_path": [
+      "office_supplies",
+      "stationery",
+      "pen"
+    ],
+    "tier": "premium",
+    "material": "metal",
+    "base_unit_price": 47,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "PEN-BUD-039",
+    "item_name": "pen",
+    "category_path": [
+      "office_supplies",
+      "stationery",
+      "pen"
+    ],
+    "tier": "budget",
+    "material": "plastic",
+    "base_unit_price": 30,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "PEN-STA-040",
+    "item_name": "pen",
+    "category_path": [
+      "office_supplies",
+      "stationery",
+      "pen"
+    ],
+    "tier": "standard",
+    "material": "metal",
+    "base_unit_price": 17,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "PEN-STA-041",
+    "item_name": "pen",
+    "category_path": [
+      "office_supplies",
+      "stationery",
+      "pen"
+    ],
+    "tier": "standard",
+    "material": "metal",
+    "base_unit_price": 39,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "PEN-BUD-042",
+    "item_name": "pen",
+    "category_path": [
+      "office_supplies",
+      "stationery",
+      "pen"
+    ],
+    "tier": "budget",
+    "material": "metal",
+    "base_unit_price": 2,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "NOTEB-PRE-043",
+    "item_name": "notebook",
+    "category_path": [
+      "office_supplies",
+      "stationery",
+      "notebook"
+    ],
+    "tier": "premium",
+    "material": "leather_cover",
+    "base_unit_price": 6,
+    "compliance_tags": [
+      "restricted_material"
+    ],
+    "sensitivity_profile": {
+      "reveal_level": "INTERNAL"
+    }
+  },
+  {
+    "sku": "NOTEB-STA-044",
+    "item_name": "notebook",
+    "category_path": [
+      "office_supplies",
+      "stationery",
+      "notebook"
+    ],
+    "tier": "standard",
+    "material": "leather_cover",
+    "base_unit_price": 21,
+    "compliance_tags": [
+      "restricted_material"
+    ],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "COPY_-STA-045",
+    "item_name": "copy_paper",
+    "category_path": [
+      "office_supplies",
+      "paper",
+      "copy_paper"
+    ],
+    "tier": "standard",
+    "material": "A3",
+    "base_unit_price": 8,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "COPY_-STA-046",
+    "item_name": "copy_paper",
+    "category_path": [
+      "office_supplies",
+      "paper",
+      "copy_paper"
+    ],
+    "tier": "standard",
+    "material": "A4",
+    "base_unit_price": 12,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  },
+  {
+    "sku": "COPY_-STA-047",
+    "item_name": "copy_paper",
+    "category_path": [
+      "office_supplies",
+      "paper",
+      "copy_paper"
+    ],
+    "tier": "standard",
+    "material": "A4",
+    "base_unit_price": 6,
+    "compliance_tags": [],
+    "sensitivity_profile": {
+      "reveal_level": "PUBLIC"
+    }
+  }
+]
